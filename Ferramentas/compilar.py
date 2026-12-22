@@ -100,6 +100,41 @@ for jp,pt in json.loads((r/'Textos/eventos.json').read_text('utf8')).items():
  for m in hits:
   dat[m.start():m.end()-1]=value.ljust(len(key),bytes(1))
  print('Evento',len(hits))
+# Falas em registros fixos de 40 bytes (20 caracteres). A chave é a posição
+# da primeira ocorrência no BUGER2.DAT; a mesma fala é trocada nas cópias.
+def encode_fala(s):
+ out=bytearray()
+ for part in re.split(r'(STR\d\d|\{[okq]\}|\.{2,})',s):
+  if not part:continue
+  if part.startswith('STR'):out.extend(part.encode('ascii'))
+  elif part[0]=='{':out.extend({'o':'ｏ','k':'ｋ','q':'口'}[part[1]].encode('cp932'))
+  elif part.startswith('..'):out.extend(('・'*len(part)).encode('cp932'))
+  else:out.extend(encode(part.replace('À','A').replace('à','a')))
+ return out
+def letra(d,i):
+ return (0x81<=d[i]<=0x9f or 0xe0<=d[i]<=0xea) and d[i+1]>=0x40
+def meio_de_frase(d,m):
+ # Um registro completo de 20 caracteres pode anteceder outro sem terminador.
+ return letra(d,m-2) and letra(d,m-4) and 0 in d[m-40:m]
+original_dat=get('/BUGER2.DAT')
+trocadas=0
+for offset,line in json.loads((r/'Textos/falas.json').read_text('utf8')).items():
+ a=int(offset)
+ key=original_dat[a:a+40].split(bytes(1))[0]
+ value=encode_fala(line)
+ assert key and len(value)<=40,(offset,line)
+ m=original_dat.find(key)
+ hits=0
+ while m>=0:
+  livre=m%2==0 and not any(original_dat[m+len(key):m+40])
+  inicio=not meio_de_frase(original_dat,m)
+  if livre and inicio and dat[m:m+40]==original_dat[m:m+40]:
+   dat[m:m+40]=value.ljust(40,bytes(1))
+   hits+=1
+  m=original_dat.find(key,m+2)
+ assert hits or dat[a:a+40]!=original_dat[a:a+40],(offset,line)
+ trocadas+=hits
+print('Registros de fala',trocadas)
 F={};B={};T={}
 for i in range(256):
  j=(i<<1)^(0x11d if i&128 else 0)
