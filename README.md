@@ -9,7 +9,7 @@ Tradução experimental de [davidcarloss70-oss](https://github.com/davidcarloss7
 Aplique o [patch PPF3](Patches/Burger-Burger-2-PTBR.ppf) uma única vez a uma cópia limpa do BIN. Use o CUE correspondente e abra o jogo desde o início. O patch não inclui o disco original.
 
 - SHA-256 original `63517356be5c695a810fb138a2c6a9050f1d4f0c964e7c6fc389698b9fefb8af`
-- SHA-256 traduzido `2f7c9789a5994fd16595a10036e147360a2ab2c0ee82b4994e5fc735556de1f3`
+- SHA-256 traduzido `413c0df67883a407cc1fbecc7c5c606efdbf1fc730e04aad5a3643c0aa2d556a`
 
 ## Cobertura desta versão
 
@@ -17,6 +17,7 @@ Aplique o [patch PPF3](Patches/Burger-Burger-2-PTBR.ppf) uma única vez a uma c�
 - 169 registros de ingredientes e 37 de profissões, incluindo repetições e abreviações. Os nomes compartilham espaço e sufixos.
 - 19 linhas da abertura, 141 linhas de apresentação de 17 destinos e sete mensagens de eventos repetidas em diferentes arquivos internos.
 - 4.223 falas em Textos/falas.json (tutorial, campanhas, viagens, rivais, relatórios, premiação e finais).
+- Criação de receitas, descrições dos hambúrgueres, minijogos e avisos em Textos/dados.json.
 - Teclado latino inicial e onze letras acentuadas. A fonte reaproveita posições raras, o que pode afetar alguns textos japoneses. No mapa, OK confirma e X cancela.
 
 As contagens medem registros, não a porcentagem traduzida. Ainda há japonês em gráficos, ruas, diálogos e perfis. Vídeos, campanhas completas, demais eventos, salvamento e o encaixe de todos os ingredientes precisam de revisão.

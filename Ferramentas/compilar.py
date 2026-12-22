@@ -27,8 +27,8 @@ buffers={k:bytearray(get(k)) for k in ['/SLPM_862.46','/BUGER2.DAT']}
 exe,dat=buffers.values()
 import unicodedata
 # Duas posições livres e glifos raros da fonte original.
-glyphs=dict(zip('ÃÇÁÉÍÓÚÊÔÂÕ',[147,148,191,242,245,275,282,292,338,363,375]))
-for idx,code in [(147,0x8195),(148,0x8196)]:
+glyphs=dict(zip('ÃÇÁÉÍÓÚÊÔÂÕ',[207,148,191,242,245,275,282,292,338,363,375]))
+for idx,code in [(148,0x8196)]:
  struct.pack_into('<H',exe,5556+4*idx,code)
 def encode(s):
  out=bytearray()
@@ -104,12 +104,12 @@ for jp,pt in json.loads((r/'Textos/eventos.json').read_text('utf8')).items():
 # da primeira ocorrência no BUGER2.DAT; a mesma fala é trocada nas cópias.
 def encode_fala(s):
  out=bytearray()
- for part in re.split(r'(STR\d\d|\{[okq]\}|\.{2,})',s):
+ for part in re.split(r'((?:STR|REG)\d\d|\{[okq]\}|\.{2,}|\n)',s):
   if not part:continue
-  if part.startswith('STR'):out.extend(part.encode('ascii'))
+  if re.fullmatch(r'(STR|REG)\d\d',part) or part=='\n':out.extend(part.encode('ascii'))
   elif part[0]=='{':out.extend({'o':'ｏ','k':'ｋ','q':'口'}[part[1]].encode('cp932'))
   elif part.startswith('..'):out.extend(('・'*len(part)).encode('cp932'))
-  else:out.extend(encode(part.replace('À','A').replace('à','a')))
+  else:out.extend(encode(part.replace('À','A').replace('à','a').replace('　',' ')))
  return out
 def letra(d,i):
  return (0x81<=d[i]<=0x9f or 0xe0<=d[i]<=0xea) and d[i+1]>=0x40
@@ -135,6 +135,27 @@ for offset,line in json.loads((r/'Textos/falas.json').read_text('utf8')).items()
  assert hits or dat[a:a+40]!=original_dat[a:a+40],(offset,line)
  trocadas+=hits
 print('Registros de fala',trocadas)
+# Textos soltos (criação de receitas, descrições, minijogos e avisos).
+# A chave é a posição da primeira ocorrência; as cópias iguais também mudam.
+soltos=0
+for offset,line in json.loads((r/'Textos/dados.json').read_text('utf8')).items():
+ a=int(offset)
+ key=original_dat[a:original_dat.index(0,a)]
+ value=encode_fala(line)
+ q=a+len(key)
+ while q<len(original_dat) and original_dat[q]==0 and q-a<40:q+=1
+ cap=max(len(key),min(q-a-1,40))
+ assert key and len(value)<=cap,(offset,line)
+ m=original_dat.find(key+bytes(1))
+ while m>=0:
+  if m%2==a%2 and original_dat[m-1]==0 and dat[m:m+len(key)+1]==key+bytes(1):
+   fim=m+max(len(key),len(value))
+   if not any(original_dat[m+len(key):fim+1]):
+    dat[m:fim]=value.ljust(fim-m,bytes(1));soltos+=1
+  m=original_dat.find(key+bytes(1),m+1)
+ if dat[a:a+len(key)]==key:
+  dat[a:a+max(len(key),len(value))]=value.ljust(max(len(key),len(value)),bytes(1));soltos+=1
+print('Textos soltos',soltos)
 F={};B={};T={}
 for i in range(256):
  j=(i<<1)^(0x11d if i&128 else 0)
