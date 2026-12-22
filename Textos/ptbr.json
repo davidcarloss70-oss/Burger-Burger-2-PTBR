@@ -801,7 +801,7 @@
     "arquivo": "/BUGER2.DAT",
     "pos": 8369304,
     "jp": "名前：ロドリゲス　カトウ",
-    "pt": "R. Kato"
+    "pt": "R Kato"
   },
   {
     "arquivo": "/BUGER2.DAT",
@@ -831,7 +831,7 @@
     "arquivo": "/BUGER2.DAT",
     "pos": 8369160,
     "jp": "名前：ミセス　ラズベリー",
-    "pt": "Sra. Berry"
+    "pt": "Mrs Berry"
   },
   {
     "arquivo": "/BUGER2.DAT",
@@ -855,19 +855,19 @@
     "arquivo": "/BUGER2.DAT",
     "pos": 8369044,
     "jp": "名前：ター・メリック",
-    "pt": "T. Meric"
+    "pt": "Ta Meric"
   },
   {
     "arquivo": "/BUGER2.DAT",
     "pos": 8369016,
     "jp": "インドしゅっしんのびじん",
-    "pt": "Vidente da"
+    "pt": "Vidente que"
   },
   {
     "arquivo": "/BUGER2.DAT",
     "pos": 8368968,
     "jp": "かていに生まれ、じつは",
-    "pt": "em família"
+    "pt": "família"
   },
   {
     "arquivo": "/BUGER2.DAT",
@@ -891,7 +891,7 @@
     "arquivo": "/BUGER2.DAT",
     "pos": 8368928,
     "jp": "名前：リー・チェン",
-    "pt": "Lee Chen"
+    "pt": "Li Chen"
   },
   {
     "arquivo": "/BUGER2.DAT",
@@ -915,13 +915,13 @@
     "arquivo": "/BUGER2.DAT",
     "pos": 8368824,
     "jp": "名前：アンナ・ミラ",
-    "pt": "Ana Mira"
+    "pt": "Anna Mira"
   },
   {
     "arquivo": "/BUGER2.DAT",
     "pos": 8369448,
     "jp": "名前：キャロット",
-    "pt": "Cenoura"
+    "pt": "Carrot"
   },
   {
     "arquivo": "/BUGER2.DAT",
@@ -957,7 +957,7 @@
     "arquivo": "/BUGER2.DAT",
     "pos": 8369492,
     "jp": "ホンコン出身の　おんなの子。",
-    "pt": "de Hong Kong."
+    "pt": "De Hong Kong,"
   },
   {
     "arquivo": "/BUGER2.DAT",
@@ -993,7 +993,7 @@
     "arquivo": "/BUGER2.DAT",
     "pos": 8368992,
     "jp": "うらないし。ゆう福な",
-    "pt": "Índia e de"
+    "pt": "nasceu numa"
   },
   {
     "arquivo": "/BUGER2.DAT",
@@ -1011,13 +1011,13 @@
     "arquivo": "/BUGER2.DAT",
     "pos": 8369468,
     "jp": "リー・チェンのむすめ。",
-    "pt": "Filha de Li"
+    "pt": "filha de Li"
   },
   {
     "arquivo": "/BUGER2.DAT",
     "pos": 8369524,
     "jp": "バーガー開発をめざしている、",
-    "pt": "Cria lanches"
+    "pt": "e lanches."
   },
   {
     "arquivo": "/SLPM_862.46",
@@ -2284,5 +2284,1157 @@
     "pos": 17176,
     "jp": "ういろうみち　",
     "pt": "Uiro"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368236,
+    "jp": "名前：レオナルド　デカプリン",
+    "pt": "Leonardo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368212,
+    "jp": "ハリウッドスターにも",
+    "pt": "Tão bonito"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368180,
+    "jp": "まけないほどのハンサム青年。",
+    "pt": "quanto um astro"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368128,
+    "jp": "おんなの子があつまってくる。",
+    "pt": "Atrai fãs!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368372,
+    "jp": "名前：山野　幸子",
+    "pt": "S Yamano"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368348,
+    "jp": "わかもののぶんかをしる",
+    "pt": "Ex docente"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368320,
+    "jp": "ために、きょうしから転職。",
+    "pt": "que estuda a"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368296,
+    "jp": "ロマンチストで、すこし",
+    "pt": "juventude."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368268,
+    "jp": "口うるさいところがある。",
+    "pt": "É exigente."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368476,
+    "jp": "名前：ピエール海人",
+    "pt": "Pierre"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368448,
+    "jp": "およぎがヘタで、かいがんに",
+    "pt": "Nada mal. Foi"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368420,
+    "jp": "打ち上げられたところを、",
+    "pt": "salvo por um"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368392,
+    "jp": "りょうしにたすけられた。",
+    "pt": "pescador."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368600,
+    "jp": "名前：ゆうき　いなさく",
+    "pt": "Yuki"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368496,
+    "jp": "にちやけんきゅうしている。",
+    "pt": "como pão."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368732,
+    "jp": "名前：ムッシュ・カプチーノ",
+    "pt": "Cappuccino"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368708,
+    "jp": "ヨーロッパをきょてんに",
+    "pt": "Músico da"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368676,
+    "jp": "かつやくしているおんがくか。",
+    "pt": "Europa. Muito"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368644,
+    "jp": "プライドが高く、料理のうでも",
+    "pt": "orgulhoso e"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368624,
+    "jp": "なかなかのもの。",
+    "pt": "bom chef."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368800,
+    "jp": "いち流のだいがくで、",
+    "pt": "Estudou"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368776,
+    "jp": "けいざいがくをまなんだ",
+    "pt": "economia e"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369588,
+    "jp": "名前：パティ　チェン",
+    "pt": "Patty Chen"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369556,
+    "jp": "中国４０００年の味をいかした",
+    "pt": "Une tradição"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369720,
+    "jp": "名前：カロリー恵",
+    "pt": "Calorie"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369688,
+    "jp": "カレッジで栄ようがくを専こう",
+    "pt": "Formada em"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369664,
+    "jp": "していた、新社会人。",
+    "pt": "nutrição."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369632,
+    "jp": "見た目は地味だが、なかなかの",
+    "pt": "Parece tímida,"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369816,
+    "jp": "名前：アン　バーガー",
+    "pt": "Ann Burger"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369792,
+    "jp": "ナイスバディのブロンド",
+    "pt": "Loira e"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369780,
+    "jp": "びじょ。",
+    "pt": "bela"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369752,
+    "jp": "だんせいしょくんのアイドル",
+    "pt": "é um ídolo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369740,
+    "jp": "である。",
+    "pt": "pop"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369932,
+    "jp": "名前：セサミ＆ペッパー",
+    "pt": "Ses e Pep"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369900,
+    "jp": "蒼バカスのあるほうがセサミ、",
+    "pt": "Sesame tem"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369876,
+    "jp": "ないほうがペッパー。",
+    "pt": "sardas."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369860,
+    "jp": "２人で１人の",
+    "pt": "Pepper"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370072,
+    "jp": "名前：キッチン　エガミ",
+    "pt": "K Egami"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370040,
+    "jp": "まるで　まほうつかいのような",
+    "pt": "Vovó com ar de"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370012,
+    "jp": "ナ銀にみちた、おばあさん。",
+    "pt": "feiticeira."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369984,
+    "jp": "せかいでいちばん、おいしい",
+    "pt": "Seu molho é"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369956,
+    "jp": "蒼ースをもっているという。",
+    "pt": "imbatível."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370196,
+    "jp": "名前：サラダ",
+    "pt": "Sarada"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370172,
+    "jp": "ダンスとハンバーガーが",
+    "pt": "Ama dançar"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370148,
+    "jp": "＃好きな　おんなの子。",
+    "pt": "e comer."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370120,
+    "jp": "コモロファミリーのメンバー",
+    "pt": "Falam que é"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370096,
+    "jp": "というウワサも・・・。",
+    "pt": "dos Komoro."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370304,
+    "jp": "名前：パルサ　ミコ",
+    "pt": "Miko"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370272,
+    "jp": "元ぎんざＮＯ・１のホステス。",
+    "pt": "Foi a melhor"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370244,
+    "jp": "ブランドファッションに身を",
+    "pt": "anfitriã de"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370212,
+    "jp": "つつんだ、ハデなおねえさん。",
+    "pt": "Ginza. É chique"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370440,
+    "jp": "名前：アサコ様",
+    "pt": "Asako"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370408,
+    "jp": "元は＃きな会社で社長ひしょを",
+    "pt": "Ex secretária"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370380,
+    "jp": "していた、６ヶ国ごをはなす",
+    "pt": "de diretor."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370352,
+    "jp": "キャリアウーマン。みんなに",
+    "pt": "Fala seis"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370324,
+    "jp": "アサコ様と　よばれている。",
+    "pt": "idiomas."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370552,
+    "jp": "名前：イトウ　トメ",
+    "pt": "Ito Tome"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370528,
+    "jp": "どこにでも　いそうな、",
+    "pt": "Uma mãe"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370504,
+    "jp": "ふつうの　おかあさん。",
+    "pt": "comum que"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370476,
+    "jp": "地元のニュースに　とても",
+    "pt": "sabe tudo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370456,
+    "jp": "くわしい、情報通。",
+    "pt": "do bairro"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370652,
+    "jp": "名前：パセリ",
+    "pt": "Paseri"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370620,
+    "jp": "今どきのふつうのオンナの子。",
+    "pt": "Uma jovem que"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370592,
+    "jp": "ハンバーガーショップにも",
+    "pt": "sempre visita"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370572,
+    "jp": "よく行くようだ。",
+    "pt": "as lojas."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370772,
+    "jp": "名前：ケンタロウ",
+    "pt": "Kentaro"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370720,
+    "jp": "ハンバーガーフリーク。",
+    "pt": "todo dia."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370688,
+    "jp": "その情ねつは、ほかのだれにも",
+    "pt": "Ninguém supera"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370872,
+    "jp": "名前：かいわれおしょう",
+    "pt": "Kaiware"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370848,
+    "jp": "ちかごろめずらしい、",
+    "pt": "Um monge"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370816,
+    "jp": "ベジタリアンの　おぼうさん。",
+    "pt": "vegetariano."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371016,
+    "jp": "名前：ミシュラン星人",
+    "pt": "Michelin"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370984,
+    "jp": "はるかかなたミシュラン星から",
+    "pt": "Veio do espaço"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370924,
+    "jp": "やってきた。ときどきなかまと",
+    "pt": "Ainda fala com"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370896,
+    "jp": "こうしんしているようだ。",
+    "pt": "seu planeta."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371136,
+    "jp": "名前：マスヒロ",
+    "pt": "Masu"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371112,
+    "jp": "見た目はマッチョだが、",
+    "pt": "Forte, tem"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371088,
+    "jp": "オネエことばをはなす。",
+    "pt": "fala suave."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371060,
+    "jp": "いつも　おハダの手入れを",
+    "pt": "Sempre cuida"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371040,
+    "jp": "かかさないらしい。",
+    "pt": "da pele."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371260,
+    "jp": "名前：ブランディ",
+    "pt": "Brandy"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371236,
+    "jp": "ナポレオンを　人生の",
+    "pt": "Admira"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371204,
+    "jp": "もくひょうにしている、ほこり",
+    "pt": "Napoleão."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371176,
+    "jp": "高き人ぶつ。それにしても",
+    "pt": "Tem orgulho"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371152,
+    "jp": "ハデなぼうしである。",
+    "pt": "do chapéu."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371384,
+    "jp": "名前：マスタードＧ",
+    "pt": "Mustard G"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371356,
+    "jp": "ニューヨークでＮＯ・１の",
+    "pt": "Rei do hot"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371324,
+    "jp": "ホットドッグメーカーだった。",
+    "pt": "dog de NY."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371300,
+    "jp": "クールでヒップホップな",
+    "pt": "Americano"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371280,
+    "jp": "アメリカ人青年。",
+    "pt": "descolado"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371496,
+    "jp": "名前：ナゲット日高",
+    "pt": "Hidaka"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371472,
+    "jp": "ハンバーガーに関する、",
+    "pt": "Tem um guia"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371444,
+    "jp": "あらゆる情報が記載された",
+    "pt": "com tudo que"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371420,
+    "jp": "（＃バーガーじてん）を",
+    "pt": "se sabe de"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371404,
+    "jp": "もっている。",
+    "pt": "lanche"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371596,
+    "jp": "名前：天の川　としろう",
+    "pt": "Toshiro"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371568,
+    "jp": "あまやかされてそだった、",
+    "pt": "Rapaz mimado"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371536,
+    "jp": "おぼっちゃま。チョウネクタイ",
+    "pt": "que sempre usa"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371516,
+    "jp": "がトレードマーク。",
+    "pt": "gravata."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371732,
+    "jp": "名前：ハットリ　シロー",
+    "pt": "Hattori"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371700,
+    "jp": "子どもクッキンググランプリと",
+    "pt": "Campeão mirim"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371672,
+    "jp": "いうＴＶばんぐみで、１０年",
+    "pt": "de cozinha"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371644,
+    "jp": "もの間チャンピオンだった。",
+    "pt": "por dez anos."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371620,
+    "jp": "今いくつなのだろう？",
+    "pt": "Que idade?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371868,
+    "jp": "名前：まんぷくクン",
+    "pt": "Manpuku"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371808,
+    "jp": "口がとまるのは、ねむっている",
+    "pt": "Só descansa"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371776,
+    "jp": "時だけというウワサ。とにかく",
+    "pt": "quando está"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371756,
+    "jp": "食べるの＃好き。",
+    "pt": "dormindo."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371984,
+    "jp": "名前：ライス味平",
+    "pt": "Ajihei"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371952,
+    "jp": "イキでイナセな、元すし職人。",
+    "pt": "Ex sushiman."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371920,
+    "jp": "そのウデ前は通をもうならせる",
+    "pt": "Muito hábil e"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371888,
+    "jp": "ほど。根っからのまつり好き。",
+    "pt": "fã de festas."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372124,
+    "jp": "名前：Ｂ・Ｌ・Ｔ",
+    "pt": "BLT"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372092,
+    "jp": "ちょっとカッコイイ、今どきの",
+    "pt": "Rapaz moderno,"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372064,
+    "jp": "青年。流行にびんかんで、",
+    "pt": "vaidoso e"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372032,
+    "jp": "オシャレ。ナンパの成こう率は",
+    "pt": "bom de papo."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372004,
+    "jp": "高いらしい（本人いわく）。",
+    "pt": "Diz ele."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372228,
+    "jp": "名前：カイバラ　ユキオ",
+    "pt": "Y Kaibara"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372172,
+    "jp": "転職。リストラにあったか",
+    "pt": "Será que foi"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372148,
+    "jp": "どうかは定かでない。",
+    "pt": "demitido?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368160,
+    "jp": "かれがいるだけで、",
+    "pt": "de cinema"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368572,
+    "jp": "米どころ東北のしゅっしん。",
+    "pt": "Em Tohoku,"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368548,
+    "jp": "ライスバーガーをもっと",
+    "pt": "aprendeu a"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368524,
+    "jp": "よの中に広めようと、",
+    "pt": "usar arroz"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368760,
+    "jp": "現役のモデル。",
+    "pt": "Modelo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369612,
+    "jp": "やり手かも・・・。",
+    "pt": "mas é boa"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369840,
+    "jp": "なかよしツインズ。",
+    "pt": "é a irmã."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370744,
+    "jp": "１日１食はバーガーという、",
+    "pt": "Come lanche"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370668,
+    "jp": "まけないようだ。",
+    "pt": "seu amor."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370792,
+    "jp": "人生つねに修行である。",
+    "pt": "Só treina."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8370956,
+    "jp": "ハンバーガーを作るために",
+    "pt": "cozinhar."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8371840,
+    "jp": "いつもなにかを食べていて、",
+    "pt": "Come demais."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372200,
+    "jp": "ふつうの会社員であったが、",
+    "pt": "Mudou de área"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372304,
+    "jp": "ぼくはレオナルド。",
+    "pt": "Sou Leo."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372252,
+    "jp": "なんちゃってね。",
+    "pt": "Brincando"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372324,
+    "jp": "きょうみがありますの。",
+    "pt": "os jovens."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372432,
+    "jp": "バーガーが好きだぁ。",
+    "pt": "com arroz!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372536,
+    "jp": "わたしのびぼうで、みんなメロメロよ。",
+    "pt": "Vou encantar todos!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372912,
+    "jp": "バーガー開発に役立てたいです。",
+    "pt": "em cada lanche."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372944,
+    "jp": "カレッジで　えた　ちしきを",
+    "pt": "Uso o que sei"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372972,
+    "jp": "ドー銀、ヨロシクオネガイ、デース。",
+    "pt": "Contem comigo!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373080,
+    "jp": "２人のちからを　あわせれば、きっと",
+    "pt": "Juntas faremos"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373116,
+    "jp": "ちょっと　おしえられないねえ。",
+    "pt": "é segredo!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373148,
+    "jp": "この蒼ースの作りかたは、",
+    "pt": "Esse molho"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373248,
+    "jp": "ぜひ、ごしめい　いただきたいわ。",
+    "pt": "Escolha a mim!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373284,
+    "jp": "バーガーのトップブランドを目ざしましょ。",
+    "pt": "Rumo ao topo!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373328,
+    "jp": "ひんいが　たいせつですわ。",
+    "pt": "exige classe."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373356,
+    "jp": "これからはファーストフードといえども、",
+    "pt": "Até um lanche"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373396,
+    "jp": "とり入れられたら、きっとステキですよ。",
+    "pt": "tem outro sabor."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373436,
+    "jp": "ファーストフードにも、かていの味を",
+    "pt": "Com toque caseiro"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373472,
+    "jp": "作っていきたいと　おもいます。",
+    "pt": "que todos amem!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373504,
+    "jp": "みんなに　あいされるハンバーガーを",
+    "pt": "Quero um lanche"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373540,
+    "jp": "かけたいと　おもいます！！",
+    "pt": "nos lanches!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373568,
+    "jp": "ぼくの　この情ねつを、ハンバーガー作りに",
+    "pt": "Ponho toda a paixão"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373612,
+    "jp": "ひとつと、かんがえております。",
+    "pt": "é um treino."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373644,
+    "jp": "バーガー作り、これも　修行の",
+    "pt": "Fazer lanches"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373676,
+    "jp": "きっとお役に立ちますよ、ププピル。",
+    "pt": "Conte comigo!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373748,
+    "jp": "アタシを　やとってくれるわよねえっ。",
+    "pt": "Vai me contratar?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373788,
+    "jp": "アナタ、ス・テ・キねえ・・・。",
+    "pt": "Que charme!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373820,
+    "jp": "ちょうてんを　目ざすのだ！",
+    "pt": "até o topo!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373848,
+    "jp": "わがはいとともに",
+    "pt": "Vamos"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373868,
+    "jp": "そんなハンバーガーを作りたいよな。",
+    "pt": "que faça dançar!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373904,
+    "jp": "おもわず　おどりだしたくなるような、",
+    "pt": "Quero um lanche"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373976,
+    "jp": "この＃バーガーじてんがあれば、おん社の",
+    "pt": "Com meu guia"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374016,
+    "jp": "ボクにまかせてください！",
+    "pt": "é comigo!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374072,
+    "jp": "力をもっているか、わかるでしょう？",
+    "pt": "Viu meu talento?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374108,
+    "jp": "この金メダルを見てよ！ボクが　どれほどの",
+    "pt": "Olhe a medalha!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374152,
+    "jp": "つくるの、ちょっと　すき、ピコポコン。",
+    "pt": "Cozinhar? Um pouco."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374192,
+    "jp": "食べるの、＃すき、ピコン。",
+    "pt": "Adoro comer!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374248,
+    "jp": "あっしの　職人わざ、",
+    "pt": "Veja só"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374272,
+    "jp": "カッコイイのが　流行るよ、きっと！",
+    "pt": "vende mais!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374308,
+    "jp": "これからのハンバーガーは、オシャレで",
+    "pt": "Lanche bonito"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374372,
+    "jp": "おん社の　発展のために、ぜんりょくを",
+    "pt": "Darei tudo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372272,
+    "jp": "レオ様とよんでください・・・、",
+    "pt": "Me chame de rei"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372348,
+    "jp": "わたくし、わかもののぶんかに",
+    "pt": "Eu estudo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372412,
+    "jp": "おいら、ピエール。",
+    "pt": "Pierre!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372380,
+    "jp": "こう見えてもおよぎがヘタなの。",
+    "pt": "Não sei nadar!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372456,
+    "jp": "おらぁ、お米をつかった",
+    "pt": "Amo lanches"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372480,
+    "jp": "わたしの料理を食べたまえ。",
+    "pt": "Prove o meu!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373008,
+    "jp": "イッショケンメー、ハタラキマース。",
+    "pt": "Vou dar o máximo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373044,
+    "jp": "ステキなハンバーガーを　作れるわ！",
+    "pt": "ótimos lanches!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373176,
+    "jp": "これって、ジョーシキじゃない。",
+    "pt": "Você sabe!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373208,
+    "jp": "いまはコギャルがトレンドをきめるのよ！",
+    "pt": "Elas ditam a moda!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373712,
+    "jp": "ミシュラン星は　グルメの星です。",
+    "pt": "Somos gourmets!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8373944,
+    "jp": "発展は　まちがいないでしょう！",
+    "pt": "vamos crescer!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374044,
+    "jp": "こうきゅう食材の味見なら",
+    "pt": "Provar pratos"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374220,
+    "jp": "よく見ておくんなせえ！！",
+    "pt": "minha arte!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374348,
+    "jp": "つくす　しょぞんです。",
+    "pt": "pela firma."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372860,
+    "jp": "ためしてみてほしいアルね。",
+    "pt": "Prove!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372820,
+    "jp": "・・・・・ＺＺＺＺ・・・・・・・・・・",
+    "pt": "ZZZ..."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372508,
+    "jp": "わたしのおんがくを聞いて、",
+    "pt": "Ouça a música"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372888,
+    "jp": "中国４０００年の味、",
+    "pt": "Milênios"
   }
 ]
