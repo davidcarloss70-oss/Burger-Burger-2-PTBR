@@ -1,0 +1,2288 @@
+[
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55372,
+    "jp": "どのモードであそびますか？",
+    "pt": "Qual modo?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55312,
+    "jp": "フリーモード",
+    "pt": "Livre"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55328,
+    "jp": "シナリオモード",
+    "pt": "Cenário"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55344,
+    "jp": "　　　　データがありません",
+    "pt": "Sem dados"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374412,
+    "jp": "チェーン名をきめてください",
+    "pt": "Nome da rede?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374740,
+    "jp": "すぐにオープンさせる",
+    "pt": "Abrir já"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374764,
+    "jp": "開店のじゅんびをする",
+    "pt": "Preparar"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374788,
+    "jp": "チェーン名をきめます",
+    "pt": "Nome"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374812,
+    "jp": "ロゴマークをきめます",
+    "pt": "Criar logo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374836,
+    "jp": "ロゴマークの変更",
+    "pt": "Novo logo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374856,
+    "jp": "お店のデザインをきめます",
+    "pt": "Decorar loja"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374884,
+    "jp": "お店のデザインの変更",
+    "pt": "Nova decor."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375740,
+    "jp": "あなたのハンバーガーチェーンについて",
+    "pt": "Configure a rede"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375780,
+    "jp": "きめてください",
+    "pt": "agora!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375796,
+    "jp": "お店の開店じゅんびをします",
+    "pt": "Preparativos"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375824,
+    "jp": "これでいいですか？",
+    "pt": "Confirma?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375844,
+    "jp": "社長室長を雇ってください",
+    "pt": "Escolha líder"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375872,
+    "jp": "雇いますか？",
+    "pt": "Aceita?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 30708,
+    "jp": "はい",
+    "pt": "Sim"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 30716,
+    "jp": "いいえ",
+    "pt": "Não"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374908,
+    "jp": "ユニフォームをきめます",
+    "pt": "Uniforme"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8374932,
+    "jp": "ユニフォームの変更",
+    "pt": "Trocar"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375072,
+    "jp": "ロゴマークの色を選んでください",
+    "pt": "Cor do logo?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375104,
+    "jp": "ロゴマークの色の変更",
+    "pt": "Nova cor"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375288,
+    "jp": "ユニフォームを選んでください",
+    "pt": "Qual uniforme?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375320,
+    "jp": "カラーを選んでください",
+    "pt": "Qual a cor?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375344,
+    "jp": "カラーの変更",
+    "pt": "Cor"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375360,
+    "jp": "デザインを選んでください",
+    "pt": "Qual modelo?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375388,
+    "jp": "デザインの変更",
+    "pt": "Modelo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375404,
+    "jp": "ノーマル",
+    "pt": "Comum"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375424,
+    "jp": "すいへい",
+    "pt": "Naval"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375456,
+    "jp": "はい",
+    "pt": "Sim"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375464,
+    "jp": "いいえ",
+    "pt": "Não"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8375888,
+    "jp": "変更するこう目を選んでください",
+    "pt": "O que alterar?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 30724,
+    "jp": "メモリーカードが未フォーマットです",
+    "pt": "Sem formatacao"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 30760,
+    "jp": "すでにダウンロードされています",
+    "pt": "Ja foi baixado"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 30792,
+    "jp": "ポケットステーションが未フォーマットです",
+    "pt": "Sem formatacao"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 30920,
+    "jp": "シナリオモード・",
+    "pt": "Cenário"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 30940,
+    "jp": "ステージクリア",
+    "pt": "Vitória"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 30956,
+    "jp": "フリーモード・",
+    "pt": "Livre"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 30980,
+    "jp": "セーブしています",
+    "pt": "Salvando"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31000,
+    "jp": "メモリーカードをぬかないでください",
+    "pt": "Não tire o cartao"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31036,
+    "jp": "データをロードしています",
+    "pt": "Lendo dados"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31064,
+    "jp": "データをしらべています",
+    "pt": "Verificando"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31088,
+    "jp": "メモリーカードを",
+    "pt": "Formatar"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31108,
+    "jp": "フォーマットしますか？",
+    "pt": "o cartao?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31132,
+    "jp": "ダウンロードしています",
+    "pt": "Baixando"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31156,
+    "jp": "ポケットステーションを",
+    "pt": "Não remova"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31180,
+    "jp": "ぬかないでください",
+    "pt": "o PS"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31200,
+    "jp": "上書きしても",
+    "pt": "Gravar"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31216,
+    "jp": "よろしいですか？",
+    "pt": "por cima?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31236,
+    "jp": "ポケットステーションが",
+    "pt": "Insira o"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31260,
+    "jp": "ささってません",
+    "pt": "PS"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31276,
+    "jp": "フォーマットしています",
+    "pt": "Formatando"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 31300,
+    "jp": "新食材とお金をロードしています",
+    "pt": "Lendo recursos"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55400,
+    "jp": "ダウンロードするスロットを選択して下さい",
+    "pt": "Escolha a entrada"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55444,
+    "jp": "ポケットステーション用の",
+    "pt": "Baixar para"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55472,
+    "jp": "プログラムをダウンロードします",
+    "pt": "o PocketStation"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55512,
+    "jp": "ダウンロードが終わりました",
+    "pt": "Concluido"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55540,
+    "jp": "ポケットステーションがささっていません",
+    "pt": "Sem PocketStation"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55580,
+    "jp": "空きブロックが足りません",
+    "pt": "Sem espaço"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55608,
+    "jp": "ダウンロード失敗",
+    "pt": "Falhou"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55628,
+    "jp": "フォーマットに失敗しました",
+    "pt": "Erro formato"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55656,
+    "jp": "フォーマット終了しました",
+    "pt": "Formatado"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55684,
+    "jp": "ポケットステーションを",
+    "pt": "Volte para"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55708,
+    "jp": "時計がめんＡ／Ｂにもどして下さい",
+    "pt": "o relogio A ou B"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55744,
+    "jp": "新食材ロード終わりました",
+    "pt": "Itens lidos"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55800,
+    "jp": "データがみつかりません",
+    "pt": "Sem dados"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58752,
+    "jp": "　　ＳＡＶＥ　　",
+    "pt": "  Sal"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58784,
+    "jp": "　　クリアステージ　　",
+    "pt": "  Fase "
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58808,
+    "jp": "ステージ",
+    "pt": " OK"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58820,
+    "jp": "　　シナリオ",
+    "pt": "  Modo"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58836,
+    "jp": "　　ＢＧＭ　　　　　　　　　ＯＮ",
+    "pt": "  Música   Sim"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58872,
+    "jp": "　　ＢＧＭ　　　　　　　　ＯＦＦ",
+    "pt": "  Música   Não"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58908,
+    "jp": "　　サウンド　　　　　　ステレオ",
+    "pt": "  Som   Estéreo"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58944,
+    "jp": "　　サウンド　　　　　　モノラル",
+    "pt": "  Som      Mono"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58980,
+    "jp": "　　アドバイス　　　　　　　きく",
+    "pt": "  Dicas  Sempre"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59016,
+    "jp": "　　アドバイス　　　いちおうきく",
+    "pt": "  Dicas  Poucas"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59052,
+    "jp": "　　アドバイス　　　　　きかない",
+    "pt": "  Dicas   Nunca"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59088,
+    "jp": "　　デザイン",
+    "pt": "  Arte"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59104,
+    "jp": "　　食材のロード",
+    "pt": "  Itens"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59124,
+    "jp": "　　シナリオせんたくマップにもどる",
+    "pt": "  Voltar ao mapa"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59160,
+    "jp": "　　ゲームの終了",
+    "pt": "  Sair"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59240,
+    "jp": "スロット２",
+    "pt": "Slot2"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59252,
+    "jp": "　このデータを上書きして",
+    "pt": "Substituir"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59280,
+    "jp": "　よろしいですか？",
+    "pt": "os dados?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59300,
+    "jp": "はい",
+    "pt": "Sim"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59308,
+    "jp": "いいえ",
+    "pt": "Não"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59316,
+    "jp": "データをセーブする場所を選んでください",
+    "pt": "Onde deseja salvar?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59356,
+    "jp": "メモリーカードがささっていません",
+    "pt": "Insira o cartao"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59392,
+    "jp": "すでにデータが書きこまれています",
+    "pt": "Dados existentes"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59428,
+    "jp": "セーブに失敗しました",
+    "pt": "Erro salvar"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59452,
+    "jp": "空きブロックが足りません",
+    "pt": "Sem espaço"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59480,
+    "jp": "セーブ完了しました",
+    "pt": "Salvo"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59500,
+    "jp": "フォーマットに失敗しました",
+    "pt": "Erro formato"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59596,
+    "jp": "データをロードする場所を選んでください",
+    "pt": "Qual jogo carregar?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59636,
+    "jp": "新食材とお金のロード終わりました",
+    "pt": "Itens e verba OK"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59724,
+    "jp": "ポケットステーションがささっていません",
+    "pt": "Sem PocketStation"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59764,
+    "jp": "データがみつかりません",
+    "pt": "Sem dados"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59788,
+    "jp": "ロード失敗しました",
+    "pt": "Falhou"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59808,
+    "jp": "ポケットステーションを",
+    "pt": "Volte para"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59832,
+    "jp": "時計がめんＡ／Ｂにもどして下さい",
+    "pt": "o relogio A ou B"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59980,
+    "jp": "シナリオせんたくマップに",
+    "pt": "Ao voltar ao"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60008,
+    "jp": "もどると現ざいプレイ中の",
+    "pt": "mapa, perdera"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60036,
+    "jp": "マップのデータは失われます。",
+    "pt": "o progresso."
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60068,
+    "jp": "セーブしますか？",
+    "pt": "Salvar?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60088,
+    "jp": "ゲームを終了します",
+    "pt": "Saindo"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60108,
+    "jp": "おつかれさまでした",
+    "pt": "Até logo!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 44724,
+    "jp": "バーガーＤＥフィッシングであそびますか？",
+    "pt": "Pesca Burger?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 44768,
+    "jp": "めくってバーガーであそびますか？",
+    "pt": "Vira Burger?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 44804,
+    "jp": "つかんでバーガーであそびますか？",
+    "pt": "Pega Burger?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 44840,
+    "jp": "スペースバーガーであそびますか？",
+    "pt": "Astro Burger?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 44876,
+    "jp": "ようこそ、ミニゲームのやかたへ！",
+    "pt": "Minijogos!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47056,
+    "jp": "資金がたりません",
+    "pt": "Sem verba"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 46840,
+    "jp": "きゅうきょくのハンバーガーをつくろう",
+    "pt": "Lanche perfeito"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 46880,
+    "jp": "おおくの店舗を出しお店のイメージをあげ",
+    "pt": "Cresça e ganhe fama"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 46920,
+    "jp": "見た目も味もグッドなハンバーガーをつくろう",
+    "pt": "Una beleza e sabor!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 46964,
+    "jp": "あなたのお店のイメージをアップさせ",
+    "pt": "Melhore sua fama"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47000,
+    "jp": "たくさんの店舗を出して",
+    "pt": "Abra lojas"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47024,
+    "jp": "がんばって資金をためましょう",
+    "pt": "Junte verba!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47076,
+    "jp": "見ためも味もグッドなハンバーガーをつくろう",
+    "pt": "Una beleza e sabor!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47120,
+    "jp": "３年いないに、お店のイメージをアップさせ",
+    "pt": "Em 3 anos ganhe fama"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47164,
+    "jp": "バーガーオブザイヤーをねらおう",
+    "pt": "Vença o prêmio!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47196,
+    "jp": "３年いないに、たくさんの店舗を出し",
+    "pt": "Em 3 anos expanda"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47232,
+    "jp": "ねらおう",
+    "pt": "Mire"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47244,
+    "jp": "バーガーアワードで、じゅしょうを",
+    "pt": "no prêmio Burger!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47280,
+    "jp": "かいはつしよう",
+    "pt": "Crie"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47296,
+    "jp": "見ためも味もグッドなハンバーガーを",
+    "pt": "um belo lanche!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47332,
+    "jp": "イメージアップさせよう",
+    "pt": "Ganhe fama!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47356,
+    "jp": "あなたのバーガーショップのブランドを",
+    "pt": "Divulgue sua marca"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47396,
+    "jp": "ひろめよう",
+    "pt": "Mais!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47408,
+    "jp": "たくさんの店舗を出してハンバーガーを",
+    "pt": "Abra lojas e venda"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 47452,
+    "jp": "これからの旅行資金をためましょう",
+    "pt": "Poupe para viajar"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369304,
+    "jp": "名前：ロドリゲス　カトウ",
+    "pt": "R. Kato"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369272,
+    "jp": "にっけい３せい、メキシコ人。",
+    "pt": "Mexicano de"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369188,
+    "jp": "にっぽんにやってきた。",
+    "pt": "por raízes"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369244,
+    "jp": "あいするかぞくをのこして、",
+    "pt": "3a geração."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372720,
+    "jp": "ヤッテキタムーチョ。",
+    "pt": "raízes!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369160,
+    "jp": "名前：ミセス　ラズベリー",
+    "pt": "Sra. Berry"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369132,
+    "jp": "アメリカ中部のしゅっしん。",
+    "pt": "É dos EUA e"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369104,
+    "jp": "だんなと３人のこども達と",
+    "pt": "vive com o"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369068,
+    "jp": "しゅふれき１７年。",
+    "pt": "e filhos"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369044,
+    "jp": "名前：ター・メリック",
+    "pt": "T. Meric"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369016,
+    "jp": "インドしゅっしんのびじん",
+    "pt": "Vidente da"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368968,
+    "jp": "かていに生まれ、じつは",
+    "pt": "em família"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368948,
+    "jp": "社長れいじょう。",
+    "pt": "rica."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372648,
+    "jp": "ワタシニハ　アナタノ",
+    "pt": "Vejo o seu"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372624,
+    "jp": "ミライガ　ミエマス。",
+    "pt": "futuro!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368928,
+    "jp": "名前：リー・チェン",
+    "pt": "Lee Chen"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368896,
+    "jp": "パティ・チェンのちちおやで、",
+    "pt": "Pai de Patty."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368868,
+    "jp": "かんぽうやくにくわしく、",
+    "pt": "Sabe de ervas"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368844,
+    "jp": "ホンコンいちの料理人。",
+    "pt": "e cozinha."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368824,
+    "jp": "名前：アンナ・ミラ",
+    "pt": "Ana Mira"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369448,
+    "jp": "名前：キャロット",
+    "pt": "Cenoura"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369416,
+    "jp": "見ているだけでココロが和む、",
+    "pt": "Um coelho fofo"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369392,
+    "jp": "ラブリーなルックス。",
+    "pt": "que acalma."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369360,
+    "jp": "本当にウサギなのか、それとも",
+    "pt": "Será que tem"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369332,
+    "jp": "中に人が入っているのか？",
+    "pt": "alguém ali?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372784,
+    "jp": "・・・・・・・・・・にんじん・・・",
+    "pt": "Cenoura..."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369492,
+    "jp": "ホンコン出身の　おんなの子。",
+    "pt": "de Hong Kong."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369212,
+    "jp": "じぶんのルーツをさがすため、",
+    "pt": "Foi ao Japão"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372744,
+    "jp": "ワタシ　ジブンノ　ルーツ　サガスタメ",
+    "pt": "Vim buscar minhas"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369088,
+    "jp": "くらしている、",
+    "pt": "marido"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372684,
+    "jp": "ワタシノ　ジマンノ　アップルパイ",
+    "pt": "Quer uma torta"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372672,
+    "jp": "イカガ？",
+    "pt": "doce?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8368992,
+    "jp": "うらないし。ゆう福な",
+    "pt": "Índia e de"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372592,
+    "jp": "ホンコンいちの料理人のうでを",
+    "pt": "Veja a arte"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8372576,
+    "jp": "見せるアルよ。",
+    "pt": "do chef"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369468,
+    "jp": "リー・チェンのむすめ。",
+    "pt": "Filha de Li"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8369524,
+    "jp": "バーガー開発をめざしている、",
+    "pt": "Cria lanches"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55284,
+    "jp": "スロット１",
+    "pt": "Slot1"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 55296,
+    "jp": "スロット２",
+    "pt": "Slot2"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 59228,
+    "jp": "スロット１",
+    "pt": "Slot1"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60176,
+    "jp": "シナリオモードのマップクリア",
+    "pt": "Buscar itens"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60208,
+    "jp": "で手に入れた食材のロード",
+    "pt": "das fases"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60296,
+    "jp": "　　シナリオ　　　　手にいれた食材",
+    "pt": "  Modo     Itens"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60332,
+    "jp": "な・な・な・なんと・・・",
+    "pt": "Incrível!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60360,
+    "jp": "和牛サーロインの食材を、ごくひに",
+    "pt": "Conseguimos bife"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60396,
+    "jp": "入手することにせいこうしました。",
+    "pt": "wagyu em segredo!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60432,
+    "jp": "クリアデータをセーブしますか？",
+    "pt": "Salvar vitória?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60492,
+    "jp": "よろしいですか？",
+    "pt": "Confirma?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409088,
+    "jp": "バーガーていこくです。",
+    "pt": "Burger!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409112,
+    "jp": "ここは！！でんせつのきょだいとし",
+    "pt": "Eis o Império"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409148,
+    "jp": "バーガーていこく",
+    "pt": "Império"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409168,
+    "jp": "じょう下町です。",
+    "pt": "do reino."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409188,
+    "jp": "ここは、ふしぎの国、パステルおう国の",
+    "pt": "Pastel é a capital"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409228,
+    "jp": "パステルおう国",
+    "pt": "Pastel"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409244,
+    "jp": "おおさむシティです。",
+    "pt": "é Osamu."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409292,
+    "jp": "おおさむシティー",
+    "pt": "Osamu"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409312,
+    "jp": "パンダシティーです。",
+    "pt": "Chinatown."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409336,
+    "jp": "ここは、食の町チャイナタウンの大とし",
+    "pt": "Panda fica em"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409376,
+    "jp": "パンダシティー",
+    "pt": "Panda"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409392,
+    "jp": "にじいろシティーです。",
+    "pt": "a Pastel."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409416,
+    "jp": "ここは、パステルおう国のいりぐちの町",
+    "pt": "Arco dá acesso"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409456,
+    "jp": "にじいろシティー",
+    "pt": "Arco"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409476,
+    "jp": "こさむシティーです。",
+    "pt": "ao norte."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409500,
+    "jp": "ここは、きたの町のいりぐちの町",
+    "pt": "Kosamu fica"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409532,
+    "jp": "こさむシティー",
+    "pt": "Kosamu"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409548,
+    "jp": "コパンダシティーです。",
+    "pt": "Chinatown."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409572,
+    "jp": "ここは、チャイナタウンのいりぐちの町",
+    "pt": "Kopanda leva a"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409612,
+    "jp": "コパンダシティー",
+    "pt": "Kopanda"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409632,
+    "jp": "ここは、ケチャップシティーです。",
+    "pt": "Esta é Ketchup."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409668,
+    "jp": "ケチャップシティー",
+    "pt": "Ketchup"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409688,
+    "jp": "ここは、サルサシティーです。",
+    "pt": "Esta é Salsa."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409720,
+    "jp": "サルサシティー",
+    "pt": "Salsa"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409736,
+    "jp": "ここは、タルタルシティーです。",
+    "pt": "Esta é Tártaro."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409768,
+    "jp": "タルタルシティー",
+    "pt": "Tártaro"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409788,
+    "jp": "ここは、ミートシティーです。",
+    "pt": "Cidade da Carne"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409820,
+    "jp": "ミートシティー",
+    "pt": "Carne"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409836,
+    "jp": "ここは、ビネガーシティーです。",
+    "pt": "Esta é Vinagre."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409868,
+    "jp": "ビネガーシティー",
+    "pt": "Vinagre"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409888,
+    "jp": "ここは、デミグラシティーです。",
+    "pt": "Esta é Demi."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409920,
+    "jp": "デミグラシティー",
+    "pt": "Demi"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409940,
+    "jp": "ここは、テリヤキシティーです。",
+    "pt": "Esta é Teriyaki"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409972,
+    "jp": "テリヤキシティー",
+    "pt": "Teriyaki"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409992,
+    "jp": "さあ、あなたの旅のはじまりです。",
+    "pt": "A viagem começa!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410028,
+    "jp": "ここは、はじまりの町サウザンシティー",
+    "pt": "Esta é Mil Ilhas."
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410068,
+    "jp": "サウザンシティー",
+    "pt": "Mil Ilhas"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410092,
+    "jp": "ここは、うちゅうシティ・ムーンです。",
+    "pt": "Cidade da Lua"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410132,
+    "jp": "うちゅうシティ・ムーン",
+    "pt": "Lua"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410156,
+    "jp": "ここは、うちゅうシティ・スターです。",
+    "pt": "Cidade Estrela"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410196,
+    "jp": "うちゅうシティ・スター",
+    "pt": "Estrela"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410424,
+    "jp": "　　むずかしさ",
+    "pt": "Nível"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410440,
+    "jp": "この町にお店を出しますか？",
+    "pt": "Abrir loja?"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410468,
+    "jp": "はい",
+    "pt": "OK"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410476,
+    "jp": "いいえ",
+    "pt": "X"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410484,
+    "jp": "を、入手することが",
+    "pt": "é seu!"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410504,
+    "jp": "できました。この食材は、",
+    "pt": "Esse item"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8410532,
+    "jp": "これからのたびのやくにたつでしょう。",
+    "pt": "será muito útil!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58284,
+    "jp": "バーガーていこく　",
+    "pt": "Império"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58304,
+    "jp": "シティ・ムーン　　",
+    "pt": "Lua"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58324,
+    "jp": "パステルおう国　　",
+    "pt": "Pastel"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58344,
+    "jp": "おおさむシティー　",
+    "pt": "Osamu"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58364,
+    "jp": "パンダシティー　　",
+    "pt": "Panda"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58384,
+    "jp": "シティ・スター　　",
+    "pt": "Estrela"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58404,
+    "jp": "にじいろシティー　",
+    "pt": "Arco"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58424,
+    "jp": "こさむシティー　　",
+    "pt": "Kosamu"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58444,
+    "jp": "コパンダシティー　",
+    "pt": "Kopanda"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58464,
+    "jp": "ケチャップシティー",
+    "pt": "Ketchup"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58484,
+    "jp": "サルサシティー　　",
+    "pt": "Salsa"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58504,
+    "jp": "タルタルシティー　",
+    "pt": "Tártaro"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58524,
+    "jp": "ミートシティー　　",
+    "pt": "Carne"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58544,
+    "jp": "ビネガーシティー　",
+    "pt": "Vinagre"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58564,
+    "jp": "デミグラシティー　",
+    "pt": "Demi"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58584,
+    "jp": "テリヤキシティー　",
+    "pt": "Teriyaki"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 58604,
+    "jp": "サウザンシティー　",
+    "pt": "Mil Ilhas"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 60464,
+    "jp": "セーブせずに終了します。",
+    "pt": "Sem salvar"
+  },
+  {
+    "arquivo": "/BUGER2.DAT",
+    "pos": 8409268,
+    "jp": "ここは、きたのはての町",
+    "pt": "Ao norte"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41736,
+    "jp": "　　はい",
+    "pt": "  Sim"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41748,
+    "jp": "　　いいえ",
+    "pt": "  Não"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41760,
+    "jp": "　　資金：￥",
+    "pt": "Caixa Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41776,
+    "jp": "建築費用：￥",
+    "pt": "Custo Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41792,
+    "jp": "とつぜんですが",
+    "pt": "Atenção"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41808,
+    "jp": "よい建設地を見つけました！",
+    "pt": "Achei um lote"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41836,
+    "jp": "よい建設地を見つけましたので",
+    "pt": "Achei um lote"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41868,
+    "jp": "出店したいとおもいます",
+    "pt": "Vamos abrir"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41892,
+    "jp": "出店しますか？",
+    "pt": "Abrir?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41912,
+    "jp": "　現資金：￥",
+    "pt": "Caixa Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41928,
+    "jp": "　売却金：￥",
+    "pt": "Venda Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41944,
+    "jp": "この店の売却をオススメします！",
+    "pt": "Sugiro vender!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41976,
+    "jp": "この店はあまりよくないので",
+    "pt": "Loja em baixa"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42028,
+    "jp": "売却しますか？",
+    "pt": "Vender?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42044,
+    "jp": "増築資金：￥",
+    "pt": "Obra Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42060,
+    "jp": "そろそろ小店舗から中店舗へ",
+    "pt": "De P para M"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42088,
+    "jp": "この店の改築をオススメします！",
+    "pt": "Sugiro reforma"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42120,
+    "jp": "この店を小店舗から中店舗へ",
+    "pt": "De P para M"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42148,
+    "jp": "改築したいとおもいます",
+    "pt": "Vamos mudar"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42172,
+    "jp": "改築しますか？",
+    "pt": "Mudar?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42188,
+    "jp": "そろそろ中店舗から＃店舗へ",
+    "pt": "De M para G"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42216,
+    "jp": "この店を中店舗から＃店舗へ",
+    "pt": "De M para G"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42244,
+    "jp": "この店は、立地がよくなさそうなので",
+    "pt": "Ponto ruim"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42280,
+    "jp": "この店は、立地がよくないので",
+    "pt": "Local ruim"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42312,
+    "jp": "社員の報告をします",
+    "pt": "Equipe"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42348,
+    "jp": "チョットひとこと",
+    "pt": "Uma dica"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42368,
+    "jp": "人への経費をすこしおさえたほうが",
+    "pt": "Gaste menos com"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42404,
+    "jp": "いいとおもいますよ。",
+    "pt": "pessoal."
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 48928,
+    "jp": "立ち退き",
+    "pt": "Sair"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 48940,
+    "jp": "ＥＸＩＴ",
+    "pt": "Sair"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 48952,
+    "jp": "お店の出店場所を選んでください",
+    "pt": "Escolha um lote"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 48984,
+    "jp": "よろしいですか？",
+    "pt": "Confirma?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49004,
+    "jp": "交換するエリアを選んでください",
+    "pt": "Escolha a área"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49036,
+    "jp": "やくしょく交換するエリアを",
+    "pt": "Mudar cargos"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49064,
+    "jp": "選んでください",
+    "pt": "Escolha"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49080,
+    "jp": "やくしょくを交換しました",
+    "pt": "Cargo trocado"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49108,
+    "jp": "エリアを交換しました",
+    "pt": "Nova área"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49144,
+    "jp": "売価：￥",
+    "pt": "Preço"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49156,
+    "jp": "エネルギー：",
+    "pt": "Valor"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49172,
+    "jp": "　　　　　　　カロリー",
+    "pt": "  Calorias"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49196,
+    "jp": "／　　　名前　：",
+    "pt": "  Nome"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49216,
+    "jp": "　　　　役職　：",
+    "pt": "  Cargo"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49236,
+    "jp": "　　　　エリア：",
+    "pt": "  Área"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49256,
+    "jp": "　　　　給料　：　￥",
+    "pt": "  Salário"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49280,
+    "jp": "　　　　マネジメント力",
+    "pt": "  Gestão"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49304,
+    "jp": "　　　　開発力",
+    "pt": "  P.D."
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49320,
+    "jp": "　　　　ガッツ",
+    "pt": "  Garra"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49372,
+    "jp": "地区：",
+    "pt": "Reg"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49380,
+    "jp": "　号店",
+    "pt": "Nro"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49388,
+    "jp": "人気：",
+    "pt": "Pop"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49396,
+    "jp": "名前：",
+    "pt": "ID"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49404,
+    "jp": "店舗",
+    "pt": "Lj"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49412,
+    "jp": "改築",
+    "pt": "Amp"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49420,
+    "jp": "店舗明細",
+    "pt": "Dados"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49432,
+    "jp": "アンケート",
+    "pt": "Votos"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49444,
+    "jp": "いちらん",
+    "pt": "Lista"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49456,
+    "jp": "売却",
+    "pt": "Vda"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49464,
+    "jp": "しさつ",
+    "pt": "Ver"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49484,
+    "jp": "売却金額：￥",
+    "pt": "Venda Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49500,
+    "jp": "売却しますか？",
+    "pt": "Vender?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49516,
+    "jp": "資金：￥",
+    "pt": "Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49544,
+    "jp": "改築する店舗の＃きさを",
+    "pt": "Novo porte"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49568,
+    "jp": "改築費用：￥",
+    "pt": "Obra Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49584,
+    "jp": "売却しました",
+    "pt": "Vendida"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49600,
+    "jp": "買収",
+    "pt": "Aqu"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49608,
+    "jp": "メニュー",
+    "pt": "Menu"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49620,
+    "jp": "資金が足りません",
+    "pt": "Sem verba"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49640,
+    "jp": "買収金額：￥",
+    "pt": "Preço Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49656,
+    "jp": "買収しますか？",
+    "pt": "Compra?"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49672,
+    "jp": "買収しました",
+    "pt": "Feito"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49688,
+    "jp": "建てる店舗の＃きさを",
+    "pt": "Porte novo"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49712,
+    "jp": "建築費用：￥",
+    "pt": "Custo Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49728,
+    "jp": "ビルのテナントを賃貸します",
+    "pt": "Alugar espaço"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49756,
+    "jp": "賃貸料金：￥",
+    "pt": "Taxa Y"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49772,
+    "jp": "　　　　名前　：",
+    "pt": "  Nome"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49792,
+    "jp": "クリアじょうけん",
+    "pt": "Objetivo"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 49884,
+    "jp": "価格を決めてください",
+    "pt": "Dê um preço"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14516,
+    "jp": "サブデーバーガー",
+    "pt": "Subday"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14536,
+    "jp": "キディバーガー",
+    "pt": "Kiddy"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14552,
+    "jp": "ミスバーガー",
+    "pt": "Miss"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14568,
+    "jp": "アイダホＦキッチン",
+    "pt": "Idaho"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14588,
+    "jp": "フライディーズ",
+    "pt": "Friday"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14604,
+    "jp": "バーガーＭ",
+    "pt": "M"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14616,
+    "jp": "ビル",
+    "pt": "Ed."
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14624,
+    "jp": "＃型",
+    "pt": "G"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14632,
+    "jp": "中型",
+    "pt": "M"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14640,
+    "jp": "小型",
+    "pt": "P"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17064,
+    "jp": "みつまめみち　",
+    "pt": "Mitsu"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14680,
+    "jp": "月星区",
+    "pt": "Lua"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14688,
+    "jp": "南区　",
+    "pt": "Sul"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14696,
+    "jp": "港区　",
+    "pt": "Cai"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14704,
+    "jp": "＃国区",
+    "pt": "Rei"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14712,
+    "jp": "東区　",
+    "pt": "Les"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14720,
+    "jp": "中央区",
+    "pt": "Cen"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14728,
+    "jp": "山手区",
+    "pt": "Alt"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14736,
+    "jp": "西区　",
+    "pt": "Oes"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14744,
+    "jp": "天空区",
+    "pt": "Céu"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14752,
+    "jp": "北区　",
+    "pt": "Nor"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14760,
+    "jp": "夢草区",
+    "pt": "Son"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14768,
+    "jp": "山中区",
+    "pt": "Ser"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14784,
+    "jp": "南２区",
+    "pt": "S2"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14792,
+    "jp": "南１区",
+    "pt": "S1"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14800,
+    "jp": "東２町",
+    "pt": "L2"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14808,
+    "jp": "東１町",
+    "pt": "L1"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14816,
+    "jp": "北２区",
+    "pt": "N2"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14824,
+    "jp": "北１区",
+    "pt": "N1"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14832,
+    "jp": "富２区",
+    "pt": "R2"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14840,
+    "jp": "富１区",
+    "pt": "R1"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14848,
+    "jp": "西２町",
+    "pt": "O2"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14856,
+    "jp": "西１町",
+    "pt": "O1"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14864,
+    "jp": "東通区",
+    "pt": "L"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14872,
+    "jp": "南通区",
+    "pt": "S"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14880,
+    "jp": "北通区",
+    "pt": "N"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14888,
+    "jp": "西通区",
+    "pt": "O"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14896,
+    "jp": "東海区",
+    "pt": "ML"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14904,
+    "jp": "南海区",
+    "pt": "MS"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14912,
+    "jp": "北海区",
+    "pt": "MN"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 14920,
+    "jp": "西海区",
+    "pt": "MO"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 41708,
+    "jp": "新しい年が、あけました。",
+    "pt": "Feliz ano!"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 42004,
+    "jp": "売却したいとおもいます",
+    "pt": "Venda agora"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 16968,
+    "jp": "おおばんみち　",
+    "pt": "Oban"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 16984,
+    "jp": "あられみち　　",
+    "pt": "Arare"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17000,
+    "jp": "つぶあんみち　",
+    "pt": "Tsubuan"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17016,
+    "jp": "こしあんみち　",
+    "pt": "Koshian"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17032,
+    "jp": "もなかみち　　",
+    "pt": "Monaka"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17048,
+    "jp": "えびせんみち　",
+    "pt": "Ebisen"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17080,
+    "jp": "ごまだんごみち",
+    "pt": "Goma"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17096,
+    "jp": "みたらしみち　",
+    "pt": "Mitara"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17112,
+    "jp": "きびだんごみち",
+    "pt": "Kibi"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17128,
+    "jp": "おしるこみち　",
+    "pt": "Oshir."
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17144,
+    "jp": "ぜんざいみち　",
+    "pt": "Zenzai"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17160,
+    "jp": "あんみつみち　",
+    "pt": "Anmitsu"
+  },
+  {
+    "arquivo": "/SLPM_862.46",
+    "pos": 17176,
+    "jp": "ういろうみち　",
+    "pt": "Uiro"
+  }
+]
