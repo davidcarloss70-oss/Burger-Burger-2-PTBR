@@ -9,19 +9,20 @@ Tradução experimental de [davidcarloss70-oss](https://github.com/davidcarloss7
 Aplique o [patch PPF3](Patches/Burger-Burger-2-PTBR.ppf) uma única vez a uma cópia limpa do BIN. Use o CUE correspondente e abra o jogo desde o início. O patch não inclui o disco original.
 
 - SHA-256 original `63517356be5c695a810fb138a2c6a9050f1d4f0c964e7c6fc389698b9fefb8af`
-- SHA-256 traduzido `16dd2134abc5b2233fd6f454fac3ee380cf92b6c0035e45fb5cac74fe8040e06`
+- SHA-256 traduzido `d5053a3f5ad0c820a735aa06e24a1cb845e6065a65d2f0224d73d1124ca21b8e`
 
 ## Cobertura desta versão
 
 - 573 entradas de interface, mensagens, destinos e perfis em Textos/ptbr.json.
 - 169 registros de ingredientes e 37 de profissões, incluindo repetições e abreviações. Os nomes compartilham espaço e sufixos.
 - 19 linhas da abertura, 141 linhas de apresentação de 17 destinos e sete mensagens de eventos repetidas em diferentes arquivos internos.
-- 4.223 falas em Textos/falas.json (tutorial, campanhas, viagens, rivais, relatórios, premiação e finais).
+- 4.254 falas em Textos/falas.json (tutorial, campanhas, viagens, rivais, relatórios, premiação e finais).
 - Criação de receitas, descrições dos hambúrgueres, minijogos e avisos em Textos/dados.json.
 - Textos do programa (comidas, ruas, personagens, relatórios, menus e enquetes) em Textos/programa.json, abreviados para caber no espaço original.
+- 199 desenhos com texto japonês redesenhados em português: botões, menus, bairros dos mapas, nomes das cidades, escolha de modo e dificuldade, instruções dos minijogos, relatório de vendas, cartazes sazonais, bebidas e nomes dos lanches. A lista está em Textos/imagens.json e o desenho é feito por Ferramentas/graficos.py a partir da imagem do próprio disco, sem distribuir a arte original.
 - Teclado latino inicial e onze letras acentuadas. A fonte reaproveita posições raras, o que pode afetar alguns textos japoneses. No mapa, OK confirma e X cancela.
 
-As contagens medem registros, não a porcentagem traduzida. Ainda há japonês em gráficos (botões e rótulos desenhados) e em alguns textos soltos. Vídeos, campanhas completas, demais eventos, salvamento e o encaixe de todos os ingredientes precisam de revisão.
+As contagens medem registros, não a porcentagem traduzida. Continuam em japonês os logotipos (título e três minijogos), as miniaturas de telas do tutorial e algumas mensagens de depuração que o jogo não mostra. A busca pelos desenhos foi visual, então pode haver outros. Várias telas redesenhadas (minijogos, cartazes, prêmios, carimbo e placas de lanches) foram conferidas apenas como imagem, não dentro do jogo. Vídeos, campanhas completas, demais eventos, salvamento e o encaixe de todos os ingredientes precisam de revisão.
 
 ![Objetivo](Testes/objetivo.png) ![Loja](Testes/loja.png)
 

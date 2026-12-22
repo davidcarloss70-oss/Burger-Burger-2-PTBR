@@ -118,7 +118,9 @@ def meio_de_frase(d,m):
  return letra(d,m-2) and letra(d,m-4) and 0 in d[m-40:m]
 original_dat=get('/BUGER2.DAT')
 trocadas=0
-for offset,line in json.loads((r/'Textos/falas.json').read_text('utf8')).items():
+falas=json.loads((r/'Textos/falas.json').read_text('utf8'))
+# Registros mais longos primeiro: um trecho curto não pode sobrescrever o meio de uma frase.
+for offset,line in sorted(falas.items(),key=lambda f:-len(original_dat[int(f[0]):int(f[0])+40].split(bytes(1))[0])):
  a=int(offset)
  key=original_dat[a:a+40].split(bytes(1))[0]
  value=encode_fala(line)
@@ -168,6 +170,10 @@ for offset,line in json.loads((r/'Textos/programa.json').read_text('utf8')).item
  assert len(value)<=end-i,(offset,line)
  exe[i:end]=value.ljust(end-i,bytes(1));programa+=1
 print('Textos do programa',programa)
+# Desenhos com texto: redesenhados a partir da própria imagem do disco.
+sys.path.insert(0,str(Path(__file__).resolve().parent)); import graficos
+imagens=json.loads((Path(__file__).resolve().parents[1]/'Textos'/'imagens.json').read_text(encoding='utf-8'))
+print('Imagens redesenhadas',len(imagens),'cópias',graficos.apply(dat,imagens))
 F={};B={};T={}
 for i in range(256):
  j=(i<<1)^(0x11d if i&128 else 0)
