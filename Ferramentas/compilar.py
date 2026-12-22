@@ -104,9 +104,9 @@ for jp,pt in json.loads((r/'Textos/eventos.json').read_text('utf8')).items():
 # da primeira ocorrência no BUGER2.DAT; a mesma fala é trocada nas cópias.
 def encode_fala(s):
  out=bytearray()
- for part in re.split(r'((?:STR|REG)\d\d|\{[okq]\}|\.{2,}|\n)',s):
+ for part in re.split(r'((?:STR|REG|str)\d\d|\{[okq]\}|\.{2,}|\n|[￥／])',s):
   if not part:continue
-  if re.fullmatch(r'(STR|REG)\d\d',part) or part=='\n':out.extend(part.encode('ascii'))
+  if re.fullmatch(r'(STR|REG|str)\d\d',part) or part in ('\n','￥','／'):out.extend(part.encode('cp932'))
   elif part[0]=='{':out.extend({'o':'ｏ','k':'ｋ','q':'口'}[part[1]].encode('cp932'))
   elif part.startswith('..'):out.extend(('・'*len(part)).encode('cp932'))
   else:out.extend(encode(part.replace('À','A').replace('à','a').replace('　',' ')))
@@ -156,6 +156,18 @@ for offset,line in json.loads((r/'Textos/dados.json').read_text('utf8')).items()
  if dat[a:a+len(key)]==key:
   dat[a:a+max(len(key),len(value))]=value.ljust(max(len(key),len(value)),bytes(1));soltos+=1
 print('Textos soltos',soltos)
+# Textos do programa principal: trocados no próprio campo, sem mover ponteiros.
+programa=0
+for offset,line in json.loads((r/'Textos/programa.json').read_text('utf8')).items():
+ i=int(offset)
+ key=original[i:original.index(0,i)]
+ end=i+len(key)
+ while (end+1)%4 and original[end+1]==0:end+=1
+ if exe[i:i+len(key)]!=key:continue
+ value=encode_fala(line)
+ assert len(value)<=end-i,(offset,line)
+ exe[i:end]=value.ljust(end-i,bytes(1));programa+=1
+print('Textos do programa',programa)
 F={};B={};T={}
 for i in range(256):
  j=(i<<1)^(0x11d if i&128 else 0)
