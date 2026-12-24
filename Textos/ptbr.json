@@ -1503,13 +1503,13 @@
     "arquivo": "/SLPM_862.46",
     "pos": 41760,
     "jp": "　　資金：￥",
-    "pt": "Caixa Y"
+    "pt": "Caixa ￥"
   },
   {
     "arquivo": "/SLPM_862.46",
     "pos": 41776,
     "jp": "建築費用：￥",
-    "pt": "Custo Y"
+    "pt": "Custo ￥"
   },
   {
     "arquivo": "/SLPM_862.46",
@@ -1545,13 +1545,13 @@
     "arquivo": "/SLPM_862.46",
     "pos": 41912,
     "jp": "　現資金：￥",
-    "pt": "Caixa Y"
+    "pt": "Caixa ￥"
   },
   {
     "arquivo": "/SLPM_862.46",
     "pos": 41928,
     "jp": "　売却金：￥",
-    "pt": "Venda Y"
+    "pt": "Venda ￥"
   },
   {
     "arquivo": "/SLPM_862.46",
@@ -1575,7 +1575,7 @@
     "arquivo": "/SLPM_862.46",
     "pos": 42044,
     "jp": "増築資金：￥",
-    "pt": "Obra Y"
+    "pt": "Obra ￥"
   },
   {
     "arquivo": "/SLPM_862.46",
@@ -1803,7 +1803,7 @@
     "arquivo": "/SLPM_862.46",
     "pos": 49412,
     "jp": "改築",
-    "pt": "Amp"
+    "pt": "Ref"
   },
   {
     "arquivo": "/SLPM_862.46",
@@ -1839,7 +1839,7 @@
     "arquivo": "/SLPM_862.46",
     "pos": 49484,
     "jp": "売却金額：￥",
-    "pt": "Venda Y"
+    "pt": "Venda ￥"
   },
   {
     "arquivo": "/SLPM_862.46",
@@ -1851,7 +1851,7 @@
     "arquivo": "/SLPM_862.46",
     "pos": 49516,
     "jp": "資金：￥",
-    "pt": "Y"
+    "pt": "￥"
   },
   {
     "arquivo": "/SLPM_862.46",
@@ -1863,7 +1863,7 @@
     "arquivo": "/SLPM_862.46",
     "pos": 49568,
     "jp": "改築費用：￥",
-    "pt": "Obra Y"
+    "pt": "Obra ￥"
   },
   {
     "arquivo": "/SLPM_862.46",
@@ -1887,13 +1887,13 @@
     "arquivo": "/SLPM_862.46",
     "pos": 49620,
     "jp": "資金が足りません",
-    "pt": "Sem verba"
+    "pt": "Falta ￥"
   },
   {
     "arquivo": "/SLPM_862.46",
     "pos": 49640,
     "jp": "買収金額：￥",
-    "pt": "Preço Y"
+    "pt": "Preço ￥"
   },
   {
     "arquivo": "/SLPM_862.46",
@@ -1917,7 +1917,7 @@
     "arquivo": "/SLPM_862.46",
     "pos": 49712,
     "jp": "建築費用：￥",
-    "pt": "Custo Y"
+    "pt": "Custo ￥"
   },
   {
     "arquivo": "/SLPM_862.46",
@@ -1929,7 +1929,7 @@
     "arquivo": "/SLPM_862.46",
     "pos": 49756,
     "jp": "賃貸料金：￥",
-    "pt": "Taxa Y"
+    "pt": "Taxa ￥"
   },
   {
     "arquivo": "/SLPM_862.46",

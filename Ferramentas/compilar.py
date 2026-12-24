@@ -36,6 +36,7 @@ def encode(s):
   if c in glyphs:
    p=5556+4*glyphs[c]
    out.extend(exe[p:p+2][::-1])
+  elif c=='￥':out.extend(c.encode('cp932'))
   elif c in '.,':out.extend(('。' if c=='.' else '、').encode('cp932'))
   else:out.extend(('　' if c==' ' else chr(ord(c)+0xfee0)).encode('cp932'))
  return out
